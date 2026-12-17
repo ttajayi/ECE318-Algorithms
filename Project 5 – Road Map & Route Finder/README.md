@@ -1,4 +1,4 @@
-# Project 5 — Road Map and Route Finder
+# Project 5 — Road Map & Route Finder
 
 ## Overview
 
